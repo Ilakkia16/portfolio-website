@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ilakkia R — AI & Data Science Portfolio
 
 > Turning data into insights, ideas into experiences, and problems into solutions.
@@ -38,3 +39,6 @@ Explore the interactive experience featuring:
 - **Email**: [ammuilakkia4@gmail.com](mailto:ammuilakkia4@gmail.com)
 - **LinkedIn**: [linkedin.com/in/ilakkia-r-42427829b](https://www.linkedin.com/in/ilakkia-r-42427829b)
 - **Location**: Chennai, Tamil Nadu
+=======
+# portfolio-website
+>>>>>>> 4eccfeaed208d0f7189401467f778057ffa60365
