@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
